@@ -1,0 +1,54 @@
+[
+  {
+    "run_id": "custom_ecies_run_20260607_001500_323000",
+    "curve_id": "custom_curve_001",
+    "source_prime_id": "p512_20260606_222226_01",
+    "p_bits": 512,
+    "mode": "educational_ecies_demo",
+    "has_order": false,
+    "plaintext_length": 12,
+    "ciphertext_length": 16,
+    "decrypt_success": true,
+    "created_at": "2026-06-07T00:15:00",
+    "warning": "Curve order is not proven; use BrainpoolP512r1 for the main secure workflow unless point counting has been performed."
+  },
+  {
+    "run_id": "custom_ecies_run_20260607_090044_082100",
+    "curve_id": "custom_curve_001",
+    "source_prime_id": "p512_20260606_222226_01",
+    "p_bits": 512,
+    "mode": "educational_ecies_demo",
+    "has_order": false,
+    "plaintext_length": 14,
+    "ciphertext_length": 20,
+    "decrypt_success": true,
+    "created_at": "2026-06-07T09:00:44",
+    "warning": "Curve order is not proven; use BrainpoolP512r1 for the main secure workflow unless point counting has been performed."
+  },
+  {
+    "run_id": "custom_ecies_run_20260607_154045_619600",
+    "curve_id": "custom_curve_004",
+    "source_prime_id": "p3584_20260607_080540_07",
+    "p_bits": 3584,
+    "mode": "educational_ecies_demo",
+    "has_order": false,
+    "plaintext_length": 18,
+    "ciphertext_length": 24,
+    "decrypt_success": true,
+    "created_at": "2026-06-07T15:40:45",
+    "warning": "Curve order is not proven; use BrainpoolP512r1 for the main secure workflow unless point counting has been performed."
+  },
+  {
+    "run_id": "custom_ecies_run_20260611_104554_461300",
+    "curve_id": "custom_curve_20260611_103825_7b8aed",
+    "source_prime_id": "p4608_20260611_101932_05",
+    "p_bits": 4608,
+    "mode": "educational_ecies_demo",
+    "has_order": false,
+    "plaintext_length": 25,
+    "ciphertext_length": 36,
+    "decrypt_success": true,
+    "created_at": "2026-06-11T10:45:54",
+    "warning": "Order n is not computed. This curve is for educational ECIES/ECDH demo only."
+  }
+]

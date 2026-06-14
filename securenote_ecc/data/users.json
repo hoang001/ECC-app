@@ -1,0 +1,35 @@
+[
+  {
+    "user_id": "alice",
+    "display_name": "Alice",
+    "description": "Người tạo ghi chú / tác giả",
+    "password": "alice123",
+    "private_key_hex": "0x4f469c3de17d3fbf86613a87d3406cbf0730a328297820fac569e2fe75362a6008ca2995c2fb750719997403686efb301bdaf39b7f683ae42e001919cc9232cb",
+    "public_key_x": "0x6ad65fa2e7ce54e943fb2413574dc233a97fb58c4c3bcc3e8aba870ab1e5cab131d53e4b6f4094b8e8e7b50fb8051bd61511bdef88cfccdf00481e3b382b2772",
+    "public_key_y": "0x3b2e943a1aabafb24b015769314b33184cb48e330cf4c28cfe402e6dfd0977386028585e0475ce1736c5882698e66c2c87855256e65c015c897ebd1349ed069d",
+    "fingerprint": "5c08f38bbb22908a",
+    "created_at": "2026-05-31 07:02:49"
+  },
+  {
+    "user_id": "bob",
+    "display_name": "Bob",
+    "description": "Người nhận ghi chú",
+    "password": "bob123",
+    "private_key_hex": "0x5f864a78ca6470e72e0684a0c50a3430f12e8e18bc1bcb46079efe10da716b23b30f9e87b77800c54e4abf13ae10c09a87e1a64a033ee392f24932eecbd50d93",
+    "public_key_x": "0x2de2db2cc497f5b97c17fb2d378cb344fd79def20cd15af9e640a08e2bfce530e100c047135a50f4eb6e4d6a66b2a278ea9ba00bcc343a8d8116c23102cfafef",
+    "public_key_y": "0x5de17e5cf8fb7e449eac27efea5b7dd4d61e920ef3ed47952e362891abd4f4dbd87a0cc722d532a6adb4a052c82dc932802311cee8e7e435f01abdf94c8cd6bd",
+    "fingerprint": "0c1abc8afff78caa",
+    "created_at": "2026-05-31 07:02:49"
+  },
+  {
+    "user_id": "huyhoang",
+    "display_name": "hoàng",
+    "description": "người dùng mới",
+    "password": "hoang123",
+    "private_key_hex": "0x44579227506853290c6d1571531b8859ddf8ba48e4366206d3b2859dba34a268131922b8828d97b74d833bd6c6c692a4573f199e0531eeee8bcf8da46c0e6dbd",
+    "public_key_x": "0x60a160263f208f28134d629ecad0887f8fc9e39721c37d96925030b3deb3ab8454f82d7763c50977dfd4e39f9df1732e3e928d724b533d9cc1fb2091d66a1934",
+    "public_key_y": "0x434974278a1b8e57939f00405348a68230e294ac0fd141d974b7568a6fdddf2b04027fa02e5ee135b18bc96c56d9b33e47be6352c1efa1bc39961296f0fdbd2f",
+    "fingerprint": "9f766778ed2a5436",
+    "created_at": "2026-05-31 15:45:55"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "run_id": "prime_run_20260606_222226_3fa242",
+    "started_at": "2026-06-06T22:22:26",
+    "finished_at": "2026-06-06T22:23:26",
+    "start_bits": 512,
+    "max_bits": 4096,
+    "step_bits": 512,
+    "rounds": 40,
+    "time_limit_seconds": 60,
+    "total_time_ms": 60047,
+    "best_prime_id": "p2048_20260606_222226_04",
+    "best_bits": 2048,
+    "attempted_bits": [
+      512,
+      1024,
+      1536,
+      2048,
+      2560
+    ],
+    "success_prime_ids": [
+      "p512_20260606_222226_01",
+      "p1024_20260606_222226_02",
+      "p1536_20260606_222226_03",
+      "p2048_20260606_222226_04"
+    ],
+    "failures": [
+      {
+        "bits": 2560,
+        "reason": "time_limit_reached"
+      }
+    ],
+    "stopped_reason": "time_limit_reached"
+  },
+  {
+    "run_id": "prime_run_20260606_235305_b2a3d9",
+    "started_at": "2026-06-06T23:53:05",
+    "finished_at": "2026-06-06T23:54:35",
+    "start_bits": 512,
+    "max_bits": 4096,
+    "step_bits": 512,
+    "rounds": 40,
+    "time_limit_seconds": 90,
+    "total_time_ms": 90047,
+    "best_prime_id": "p2560_20260606_235305_05",
+    "best_bits": 2560,
+    "attempted_bits": [
+      512,
+      1024,
+      1536,
+      2048,
+      2560,
+      3072
+    ],
+    "success_prime_ids": [
+      "p512_20260606_235305_01",
+      "p1024_20260606_235305_02",
+      "p1536_20260606_235305_03",
+      "p2048_20260606_235305_04",
+      "p2560_20260606_235305_05"
+    ],
+    "failures": [
+      {
+        "bits": 3072,
+        "reason": "time_limit_reached"
+      }
+    ],
+    "stopped_reason": "time_limit_reached"
+  },
+  {
+    "run_id": "prime_run_20260607_080540_175597",
+    "started_at": "2026-06-07T08:05:40",
+    "finished_at": "2026-06-07T08:07:42",
+    "start_bits": 512,
+    "max_bits": 4096,
+    "step_bits": 512,
+    "rounds": 40,
+    "time_limit_seconds": 120,
+    "total_time_ms": 121703,
+    "best_prime_id": "p3584_20260607_080540_07",
+    "best_bits": 3584,
+    "attempted_bits": [
+      512,
+      1024,
+      1536,
+      2048,
+      2560,
+      3072,
+      3584
+    ],
+    "success_prime_ids": [
+      "p512_20260607_080540_01",
+      "p1024_20260607_080540_02",
+      "p1536_20260607_080540_03",
+      "p2048_20260607_080540_04",
+      "p2560_20260607_080540_05",
+      "p3072_20260607_080540_06",
+      "p3584_20260607_080540_07"
+    ],
+    "failures": [],
+    "stopped_reason": "time_limit_reached"
+  },
+  {
+    "run_id": "prime_run_20260607_155431_697eaa",
+    "started_at": "2026-06-07T15:54:31",
+    "finished_at": "2026-06-07T15:59:31",
+    "start_bits": 512,
+    "max_bits": 8192,
+    "step_bits": 512,
+    "rounds": 80,
+    "time_limit_seconds": 300,
+    "total_time_ms": 300155,
+    "best_prime_id": "p3584_20260607_155431_07",
+    "best_bits": 3584,
+    "attempted_bits": [
+      512,
+      1024,
+      1536,
+      2048,
+      2560,
+      3072,
+      3584,
+      4096
+    ],
+    "success_prime_ids": [
+      "p512_20260607_155431_01",
+      "p1024_20260607_155431_02",
+      "p1536_20260607_155431_03",
+      "p2048_20260607_155431_04",
+      "p2560_20260607_155431_05",
+      "p3072_20260607_155431_06",
+      "p3584_20260607_155431_07"
+    ],
+    "failures": [
+      {
+        "bits": 4096,
+        "reason": "time_limit_reached"
+      }
+    ],
+    "stopped_reason": "time_limit_reached"
+  },
+  {
+    "run_id": "prime_run_20260611_101932_d7fe47",
+    "started_at": "2026-06-11T10:19:32",
+    "finished_at": "2026-06-11T10:24:32",
+    "start_bits": 512,
+    "max_bits": 6016,
+    "step_bits": 1024,
+    "rounds": 40,
+    "time_limit_seconds": 300,
+    "total_time_ms": 300125,
+    "best_prime_id": "p4608_20260611_101932_05",
+    "best_bits": 4608,
+    "attempted_bits": [
+      512,
+      1536,
+      2560,
+      3584,
+      4608,
+      5632
+    ],
+    "success_prime_ids": [
+      "p512_20260611_101932_01",
+      "p1536_20260611_101932_02",
+      "p2560_20260611_101932_03",
+      "p3584_20260611_101932_04",
+      "p4608_20260611_101932_05"
+    ],
+    "failures": [
+      {
+        "bits": 5632,
+        "reason": "time_limit_reached"
+      }
+    ],
+    "stopped_reason": "time_limit_reached"
+  }
+]

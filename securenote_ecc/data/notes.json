@@ -1,0 +1,197 @@
+[
+  {
+    "note_id": "note_001",
+    "workspace_id": "m_t_m_hh",
+    "title": "mật mã",
+    "author_user_id": "huyhoang",
+    "recipient_user_id": "bob",
+    "payload": {
+      "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+      "curve_name": "brainpoolP512r1",
+      "rx": "0x4744a05d346386fca1d79ed93f54ab155e849e56dab0421bf8e5a55a8fa72a7611a40bd788ce626f8fd1a994d0bb074a66a50b98f6fad4cb949b7840216e7c44",
+      "ry": "0x4c38bde1a14e41ab3c9f3258ead2673959f894aff547b202033cb0b32049bc27895713f966eab74c4a5f1915665fce59c5c64499c53b69ae6e6465f34c248a40",
+      "salt": "H4uHzUKGgUDblQ/qC9TXQV1Rx6uzA4ozaWs4d2XFQHs=",
+      "nonce": "xbpPPA50TRILvWSb",
+      "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9MGMxYWJjOGFmZmY3OGNhYXx0aW1lc3RhbXA9MTc4MDIxNzU3MHxyeD00NzQ0YTA1ZDM0NjM4NmZjYTFkNzllZDkzZjU0YWIxNTVlODQ5ZTU2ZGFiMDQyMWJmOGU1YTU1YThmYTcyYTc2MTFhNDBiZDc4OGNlNjI2ZjhmZDFhOTk0ZDBiYjA3NGE2NmE1MGI5OGY2ZmFkNGNiOTQ5Yjc4NDAyMTZlN2M0NHxyeT00YzM4YmRlMWExNGU0MWFiM2M5ZjMyNThlYWQyNjczOTU5Zjg5NGFmZjU0N2IyMDIwMzNjYjBiMzIwNDliYzI3ODk1NzEzZjk2NmVhYjc0YzRhNWYxOTE1NjY1ZmNlNTljNWM2NDQ5OWM1M2I2OWFlNmU2NDY1ZjM0YzI0OGE0MA==",
+      "ciphertext": "MryPnaqTb8mLNk41RZPCEQ==",
+      "tag": "S15BW/CwpXYky/+ycju8ew==",
+      "timestamp": 1780217570,
+      "recipient_fingerprint": "0c1abc8afff78caa"
+    },
+    "signature": {
+      "algorithm": "ECDSA-SHA512",
+      "r": "0x98689f020807280ea3ac95574b331b6c3e16bccb237d12dce1d960b4c4e4600cfcc4a54494fba9b2316d490e6827a4e54c89e5d62dcf6c9b48d6bad6e7ee1033",
+      "s": "0x1e976676eeefd90e6d90888eaa67b81c0191961935577e01cd82f621b0831b42177a020be03db96e34e75d9c0f812226eb985cff1921ccc61e206db86cd0663a",
+      "author_fingerprint": "9f766778ed2a5436"
+    },
+    "created_at": "2026-05-31 15:52:51",
+    "updated_at": "2026-05-31 15:52:51"
+  },
+  {
+    "note_id": "note_002",
+    "workspace_id": "m_t_m_hh",
+    "title": "Ghi chú chia sẻ demo",
+    "author_user_id": "bob",
+    "recipient_user_id": "huyhoang",
+    "payload": {
+      "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+      "curve_name": "brainpoolP512r1",
+      "rx": "0x2645a009289fc2a93594c3d8bfabec5a14bc237c4c1941837e8af6e92ec8989da7779e008cb3dc13da6003222d3752a36649bc72fcbb6b86c71ebce2931de6ff",
+      "ry": "0x7fd354685324876ed2c70bf6aa82e9375a7f0c2813cf252f8687efbae7f5943cdaeb3a77d1bc50f32a20ea3f46808d4e56cc923be2429652b8a8c3581db01c1e",
+      "salt": "CBq3x6iRg+kgTfqYmyqt5mHMJAHYQqAkh045YVs1Cps=",
+      "nonce": "hl4k8w3Z9LHBzGgI",
+      "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9OWY3NjY3NzhlZDJhNTQzNnx0aW1lc3RhbXA9MTc4MDIxNzcwNHxyeD0yNjQ1YTAwOTI4OWZjMmE5MzU5NGMzZDhiZmFiZWM1YTE0YmMyMzdjNGMxOTQxODM3ZThhZjZlOTJlYzg5ODlkYTc3NzllMDA4Y2IzZGMxM2RhNjAwMzIyMmQzNzUyYTM2NjQ5YmM3MmZjYmI2Yjg2YzcxZWJjZTI5MzFkZTZmZnxyeT03ZmQzNTQ2ODUzMjQ4NzZlZDJjNzBiZjZhYTgyZTkzNzVhN2YwYzI4MTNjZjI1MmY4Njg3ZWZiYWU3ZjU5NDNjZGFlYjNhNzdkMWJjNTBmMzJhMjBlYTNmNDY4MDhkNGU1NmNjOTIzYmUyNDI5NjUyYjhhOGMzNTgxZGIwMWMxZQ==",
+      "ciphertext": "unrgXQwN5GcGAtHDl212W50yjJKRzCse88uqp0Jzere9W9YzwulYgOSH4QqFWroDfPCrx1yv/Z7/3qT7",
+      "tag": "aX9U7Ay1GPuI0vKVPhP26A==",
+      "timestamp": 1780217704,
+      "recipient_fingerprint": "9f766778ed2a5436"
+    },
+    "signature": {
+      "algorithm": "ECDSA-SHA512",
+      "r": "0x29480016d10e717e71554bb396297eda4fd285afa40c1eaed0dfca351892814190c21bc31d1848f14ca4a96da26a4632de28db2cc48d7fe636fad8446bed9d3e",
+      "s": "0x9a937e2f0896db51c966b8e04027c601f2d21f63bc955050882a3699f2a6a5f84cc1bb4b7f8631a2d04245f5022469078bfd43c7248bdcd9d1e64172e41d26a7",
+      "author_fingerprint": "0c1abc8afff78caa"
+    },
+    "created_at": "2026-05-31 15:55:04",
+    "updated_at": "2026-05-31 15:55:04"
+  },
+  {
+    "note_id": "note_003",
+    "workspace_id": "m_t_m_hh",
+    "note_type": "personal",
+    "title": "mật mã",
+    "author_user_id": "huyhoang",
+    "recipient_user_id": "huyhoang",
+    "access": [
+      {
+        "user_id": "huyhoang",
+        "role": "owner",
+        "payload": {
+          "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+          "curve_name": "brainpoolP512r1",
+          "rx": "0x4147b1f7038f274889189687746d2637361e587a428650f083f121c2898343a3aa40c29c730d32ca98332cc2892f0f7504b43a72f6aef370ecfd824456114db2",
+          "ry": "0x805e40e037a12fe1e5acb7e219b70c4a7be1852e93f9c79818dcbf9fc131ab714e940fec9ff94ab95557b8dd1d89ed9e39447dcae5a9a80a78851027413aa3b6",
+          "salt": "7uo6ZUsiM7iRwu284g+iIK/6LEYHsVT6Oxbq1nRG5dg=",
+          "nonce": "WlEhLV+2UjpwUxW1",
+          "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9OWY3NjY3NzhlZDJhNTQzNnx0aW1lc3RhbXA9MTc4MDIyNDU1NXxyeD00MTQ3YjFmNzAzOGYyNzQ4ODkxODk2ODc3NDZkMjYzNzM2MWU1ODdhNDI4NjUwZjA4M2YxMjFjMjg5ODM0M2EzYWE0MGMyOWM3MzBkMzJjYTk4MzMyY2MyODkyZjBmNzUwNGI0M2E3MmY2YWVmMzcwZWNmZDgyNDQ1NjExNGRiMnxyeT04MDVlNDBlMDM3YTEyZmUxZTVhY2I3ZTIxOWI3MGM0YTdiZTE4NTJlOTNmOWM3OTgxOGRjYmY5ZmMxMzFhYjcxNGU5NDBmZWM5ZmY5NGFiOTU1NTdiOGRkMWQ4OWVkOWUzOTQ0N2RjYWU1YTlhODBhNzg4NTEwMjc0MTNhYTNiNg==",
+          "ciphertext": "W4dMHqGP/Mb/9csiXqo+IfqxwfnbumMQ6hiEJRGrRzd8",
+          "tag": "UDJ1vDMicGSIPIj4QOwCQg==",
+          "timestamp": 1780224555,
+          "recipient_fingerprint": "9f766778ed2a5436"
+        }
+      }
+    ],
+    "signature": {
+      "algorithm": "ECDSA-SHA512",
+      "r": "0x866f5bfb30682f283a16eef7f6635fdd64d4fc34ba3dcf19f71c283c4a4912e1195e52a76cce496cff6e000c194d9280fe0815c12a0d1d352cb4f1854c24f929",
+      "s": "0x706e8925061970d552eb0b57121271f927db5b2020d14e5ac2b5e3047b37b7f531c684b130d0806681b0bab5bbdc9e9c2f02598d070791f4746de1cd5a7e7e5",
+      "author_fingerprint": "9f766778ed2a5436"
+    },
+    "created_at": "2026-05-31 17:49:16",
+    "updated_at": "2026-05-31 17:49:16"
+  },
+  {
+    "note_id": "note_004",
+    "workspace_id": "m_t_m_hh",
+    "note_type": "shared",
+    "title": "huyhoang",
+    "author_user_id": "huyhoang",
+    "recipient_user_id": "alice",
+    "access": [
+      {
+        "user_id": "alice",
+        "role": "recipient",
+        "payload": {
+          "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+          "curve_name": "brainpoolP512r1",
+          "rx": "0x87e9579b7f6d1474b329b6cca68a7b607bafa6464d14493e2206ad646197aba1960e5bd0bef52d389513eae3defd7434d057a6a87fc341aa150dd6bf4b350f38",
+          "ry": "0x1d371958f6330c52ed1a040c884f1395175a8eb55402c4c6d597af06071e56cfea5821dc6e6da1158f9b50719c696ec053c198ac1a96ec771604e20ad357a045",
+          "salt": "7NQGwF4k1bEFJPvRH2T+VovYe54OxUkwrow0yxDMHsA=",
+          "nonce": "gVklSUBkc+7z/ypd",
+          "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9NjVmNzJkZjFiYmZiZjZlZHx0aW1lc3RhbXA9MTc4MDIyNjc2N3xyeD04N2U5NTc5YjdmNmQxNDc0YjMyOWI2Y2NhNjhhN2I2MDdiYWZhNjQ2NGQxNDQ5M2UyMjA2YWQ2NDYxOTdhYmExOTYwZTViZDBiZWY1MmQzODk1MTNlYWUzZGVmZDc0MzRkMDU3YTZhODdmYzM0MWFhMTUwZGQ2YmY0YjM1MGYzOHxyeT0xZDM3MTk1OGY2MzMwYzUyZWQxYTA0MGM4ODRmMTM5NTE3NWE4ZWI1NTQwMmM0YzZkNTk3YWYwNjA3MWU1NmNmZWE1ODIxZGM2ZTZkYTExNThmOWI1MDcxOWM2OTZlYzA1M2MxOThhYzFhOTZlYzc3MTYwNGUyMGFkMzU3YTA0NQ==",
+          "ciphertext": "PiKDnlvcGpIRhA44tH90f94R0aitpCs=",
+          "tag": "M1UFjvGbiZPsIgyduC2PAw==",
+          "timestamp": 1780226767,
+          "recipient_fingerprint": "65f72df1bbfbf6ed"
+        }
+      },
+      {
+        "user_id": "huyhoang",
+        "role": "author",
+        "payload": {
+          "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+          "curve_name": "brainpoolP512r1",
+          "rx": "0x15ea13cbdf83e196e05b37416b61ba069076f1aae4bd5be24e98e536e10b68a61a98f7906b6b7df8f21eb97b80adb0a793222250d80ad1d83ee965ef5015fe67",
+          "ry": "0x86243c54aafdf5718a2756ffe2446aeecca8dfe87521123abaa53cba074dd58f8265f0b6e103d8d5706c076a974eb438b18de18872fc5278f190a93d968a9a80",
+          "salt": "8ie2NY2XmipAnUDd70IA90h2G7fMLIrbyuQxbMLns1I=",
+          "nonce": "NqYrq7dss443NMkg",
+          "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9OWY3NjY3NzhlZDJhNTQzNnx0aW1lc3RhbXA9MTc4MDIyNjc2OXxyeD0xNWVhMTNjYmRmODNlMTk2ZTA1YjM3NDE2YjYxYmEwNjkwNzZmMWFhZTRiZDViZTI0ZTk4ZTUzNmUxMGI2OGE2MWE5OGY3OTA2YjZiN2RmOGYyMWViOTdiODBhZGIwYTc5MzIyMjI1MGQ4MGFkMWQ4M2VlOTY1ZWY1MDE1ZmU2N3xyeT04NjI0M2M1NGFhZmRmNTcxOGEyNzU2ZmZlMjQ0NmFlZWNjYThkZmU4NzUyMTEyM2FiYWE1M2NiYTA3NGRkNThmODI2NWYwYjZlMTAzZDhkNTcwNmMwNzZhOTc0ZWI0MzhiMThkZTE4ODcyZmM1Mjc4ZjE5MGE5M2Q5NjhhOWE4MA==",
+          "ciphertext": "LQJudVAmKX2QdkN/aFjZLM5zKBGDnGg=",
+          "tag": "dcOy+8rsWv5hLSrsQkFnyQ==",
+          "timestamp": 1780226769,
+          "recipient_fingerprint": "9f766778ed2a5436"
+        }
+      }
+    ],
+    "signature": {
+      "algorithm": "ECDSA-SHA512",
+      "r": "0x24f6ccfe2f0e3b460a7e6b0267b3c13a74e78d60737126193e12b5e2f2b9b8d56be448586cbfab02cc58a824cc62f10e83209293b4d0c2b5eaf3097f01f5db73",
+      "s": "0x9ddb3af1ce8cc8374b44b15185077aa8373ec1d783a0b7ace5e69ee44b8571ea33053c2e9b5abcb2d98816f741573781f3de78b89aa7c43d01778f8da05f9422",
+      "author_fingerprint": "9f766778ed2a5436"
+    },
+    "created_at": "2026-05-31 18:26:10",
+    "updated_at": "2026-05-31 18:26:10"
+  },
+  {
+    "note_id": "note_005",
+    "workspace_id": "m_n_m_t_m",
+    "note_type": "shared",
+    "title": "mật man",
+    "author_user_id": "huyhoang",
+    "recipient_user_id": "alice",
+    "access": [
+      {
+        "user_id": "alice",
+        "role": "recipient",
+        "payload": {
+          "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+          "curve_name": "brainpoolP512r1",
+          "rx": "0xa263004bcbbd5c84feaf43ddf9c7e6b82f1661d643f7800af0e07a76d4bbcf98c1fa7a297aee510b2649834ea686cb0808714c2d9b702638acfaf6e9348fde4e",
+          "ry": "0x3e3ce2cbf6362dc6bbd9d156a173778ee263f5af0fbe58cec264d8059971188446d37ae623b614608e94749293104694d61941dddb35b15e2de69282feb04801",
+          "salt": "zqEmGjIxh8QFuI1d8d/XUBP0fnUluw8o7qsvIb9MMDQ=",
+          "nonce": "O7dfJ5Jbs+K20Ymw",
+          "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9NjVmNzJkZjFiYmZiZjZlZHx0aW1lc3RhbXA9MTc4MDI3NjE0M3xyeD1hMjYzMDA0YmNiYmQ1Yzg0ZmVhZjQzZGRmOWM3ZTZiODJmMTY2MWQ2NDNmNzgwMGFmMGUwN2E3NmQ0YmJjZjk4YzFmYTdhMjk3YWVlNTEwYjI2NDk4MzRlYTY4NmNiMDgwODcxNGMyZDliNzAyNjM4YWNmYWY2ZTkzNDhmZGU0ZXxyeT0zZTNjZTJjYmY2MzYyZGM2YmJkOWQxNTZhMTczNzc4ZWUyNjNmNWFmMGZiZTU4Y2VjMjY0ZDgwNTk5NzExODg0NDZkMzdhZTYyM2I2MTQ2MDhlOTQ3NDkyOTMxMDQ2OTRkNjE5NDFkZGRiMzViMTVlMmRlNjkyODJmZWIwNDgwMQ==",
+          "ciphertext": "5AyWPvIRlykOaxKxeqUi",
+          "tag": "IgZt/1MqZcPuMDTe6a81iw==",
+          "timestamp": 1780276143,
+          "recipient_fingerprint": "65f72df1bbfbf6ed"
+        }
+      },
+      {
+        "user_id": "huyhoang",
+        "role": "author",
+        "payload": {
+          "algorithm": "ECIES-ECDH-HKDF-SHA512-AES-256-GCM",
+          "curve_name": "brainpoolP512r1",
+          "rx": "0x13a2d105c1ae43421433fbebc044189f005976898c9eadd77081cbea5b8fc2cf26efa99c4c147aa2a0df24e08c1ca14f0d5e3827456cc6fe07221ee4d0c8c10a",
+          "ry": "0x83eca65373260e99ac1538bda3486af7c63e52fda739f111be88e0c1363bd0eb74ff21b8d91b68f91e9fa1e3a605a6f48c242c879d60052b3ffa861ffcc9302a",
+          "salt": "Mu2Psxta0KQaFN7F+yW/J4OiqVf6gIRjrnIswz1c4PE=",
+          "nonce": "AW3WlYvLNAFp/Xvt",
+          "aad": "YXBwPVNlY3VyZU5vdGUtRUNDLXYxfGFsZ29yaXRobT1FQ0lFUy1FQ0RILUhLREYtU0hBNTEyLUFFUy0yNTYtR0NNfGN1cnZlPWJyYWlucG9vbFA1MTJyMXxyZWNpcGllbnQ9OWY3NjY3NzhlZDJhNTQzNnx0aW1lc3RhbXA9MTc4MDI3NjE0NHxyeD0xM2EyZDEwNWMxYWU0MzQyMTQzM2ZiZWJjMDQ0MTg5ZjAwNTk3Njg5OGM5ZWFkZDc3MDgxY2JlYTViOGZjMmNmMjZlZmE5OWM0YzE0N2FhMmEwZGYyNGUwOGMxY2ExNGYwZDVlMzgyNzQ1NmNjNmZlMDcyMjFlZTRkMGM4YzEwYXxyeT04M2VjYTY1MzczMjYwZTk5YWMxNTM4YmRhMzQ4NmFmN2M2M2U1MmZkYTczOWYxMTFiZTg4ZTBjMTM2M2JkMGViNzRmZjIxYjhkOTFiNjhmOTFlOWZhMWUzYTYwNWE2ZjQ4YzI0MmM4NzlkNjAwNTJiM2ZmYTg2MWZmY2M5MzAyYQ==",
+          "ciphertext": "YUUsizz4nkXUVPE7XRne",
+          "tag": "321k4/MUen5aJQoIGXQjug==",
+          "timestamp": 1780276144,
+          "recipient_fingerprint": "9f766778ed2a5436"
+        }
+      }
+    ],
+    "signature": {
+      "algorithm": "ECDSA-SHA512",
+      "r": "0x266e6fe142aff4bf0963f072d0180795e4ffbed6bc22c9c90a281259759104b82c7e8a16ebc21052c92ed6412c860c7a653f80e0420ed19df1631304e5a3cabf",
+      "s": "0x5beb62217a968040898dbcee91c819f4c78cd3baa4386359bc96655f4d5819b793d1343c9bad8ab8ea75b928fc3138c916ccc39cbf18125700afadbd68f41b3d",
+      "author_fingerprint": "9f766778ed2a5436"
+    },
+    "created_at": "2026-06-01 08:09:05",
+    "updated_at": "2026-06-01 08:09:05"
+  }
+]
